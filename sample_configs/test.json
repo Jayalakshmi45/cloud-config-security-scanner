@@ -1,0 +1,7 @@
+{
+  "resource": "storage_bucket",
+  "name": "user-data",
+  "public": true,
+  "encryption": false,
+  "logging": false
+}

@@ -1,0 +1,16 @@
+[
+  {
+    "resource": "storage_bucket",
+    "name": "user-data",
+    "public": true,
+    "encryption": false,
+    "logging": false
+  },
+  {
+    "resource": "database",
+    "name": "user-db",
+    "public": false,
+    "encryption": true,
+    "logging": false
+  }
+]
